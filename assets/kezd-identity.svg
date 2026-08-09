@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 520" role="img" aria-labelledby="title desc">
+  <title id="title">KEZD identity and 100x slogan</title>
+  <desc id="desc">KEZD. Systems over one-off outputs. 100x. Make global business reachable.</desc>
+  <style>
+    .ink { fill: #171716; }
+    .rule { stroke: #171716; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #F4F4F2; }
+      .rule { stroke: #F4F4F2; }
+    }
+  </style>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path class="rule" d="M60 60H1440M60 460H1440" fill="none" stroke-width="1" opacity="0.18"/>
+
+    <text class="ink" x="80" y="292" font-size="150" font-weight="700">KEZD</text>
+
+    <g transform="translate(650 0)">
+      <text class="ink" x="0" y="168" font-size="36" font-weight="500">SYSTEMS &gt;</text>
+      <text class="ink" x="0" y="250" font-size="66" font-weight="700">ONE-OFF OUTPUTS.</text>
+
+      <rect x="0" y="322" width="170" height="66" fill="#2B7FFF"/>
+      <text x="85" y="366" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">100x</text>
+      <text class="ink" x="202" y="366" font-size="28" font-weight="500">MAKE GLOBAL BUSINESS REACHABLE.</text>
+    </g>
+  </g>
+</svg>
