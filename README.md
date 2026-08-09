@@ -33,8 +33,8 @@ I build AI products, agent workflows, and high-quality AI commercial video syste
 
 ## SELECTED WORK / 精选项目
 
-> Public work will appear here when it is ready.  
-> 首批公开项目准备完成后，会在这里出现。
+> Building in public starts here.  
+> 从这里开始公开构建。
 
 ## PRINCIPLES / 原则
 
