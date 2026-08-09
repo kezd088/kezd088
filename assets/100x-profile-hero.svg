@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 460" role="img" aria-labelledby="title desc">
+  <title id="title">100x profile banner</title>
+  <desc id="desc">The 100x mark with a visually centered blue x and the brand descriptor.</desc>
+  <rect width="1500" height="460" fill="#F4F4F2"/>
+  <g transform="translate(350 24) scale(4)">
+    <g fill="none" stroke="#171716" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M31 30 39 22v56"/>
+      <rect x="55" y="22" width="36" height="56" rx="18"/>
+      <rect x="99" y="22" width="36" height="56" rx="18"/>
+    </g>
+    <g fill="none" stroke="#2B7FFF" stroke-width="5.5" stroke-linecap="square">
+      <path d="m143 37 26 26M169 37l-26 26"/>
+    </g>
+  </g>
+  <text x="750" y="390" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="3.2" fill="#171716">HIGH-QUALITY AI VIDEO FOR GLOBAL BUSINESS</text>
+</svg>
