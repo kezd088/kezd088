@@ -1,23 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540" role="img" aria-labelledby="title desc">
   <title id="title">100x mobile profile banner</title>
-  <desc id="desc">The official 100x E1 mark arranged for a narrow profile viewport.</desc>
-  <rect width="600" height="560" fill="#F4F4F2"/>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#171716">
-    <text x="40" y="66" font-size="19" letter-spacing="1.8">HIGH-QUALITY AI VIDEO</text>
-    <text x="40" y="96" font-size="19" letter-spacing="1.8">FOR GLOBAL BUSINESS</text>
-    <text x="40" y="512" font-size="14" letter-spacing="2.8" fill="#666662">LAUNCH / PACK / OS</text>
-  </g>
-  <rect x="40" y="132" width="520" height="4" fill="#2B7FFF"/>
-  <g transform="translate(70 190)">
-    <g transform="scale(2.2)">
-      <g fill="none" stroke="#171716" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M31 30 39 22v56"/>
-        <rect x="55" y="22" width="36" height="56" rx="18"/>
-        <rect x="99" y="22" width="36" height="56" rx="18"/>
-      </g>
-      <g fill="none" stroke="#2B7FFF" stroke-width="5.5" stroke-linecap="square">
-        <path d="m143 12 22 22M165 12l-22 22"/>
-      </g>
+  <desc id="desc">The 100x mark with a visually centered blue x, arranged for a narrow viewport.</desc>
+  <rect width="600" height="540" fill="#F4F4F2"/>
+  <g transform="translate(30 92) scale(2.7)">
+    <g fill="none" stroke="#171716" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M31 30 39 22v56"/>
+      <rect x="55" y="22" width="36" height="56" rx="18"/>
+      <rect x="99" y="22" width="36" height="56" rx="18"/>
     </g>
+    <g fill="none" stroke="#2B7FFF" stroke-width="5.5" stroke-linecap="square">
+      <path d="m143 37 26 26M169 37l-26 26"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2.4" fill="#171716">
+    <text x="300" y="418">HIGH-QUALITY AI VIDEO</text>
+    <text x="300" y="450">FOR GLOBAL BUSINESS</text>
   </g>
 </svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" role="img" aria-labelledby="title desc">
+  <title id="title">100x mobile signal field</title>
+  <desc id="desc">A centered x crossed by a moving signal line, arranged for a narrow viewport.</desc>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  <rect width="600" height="620" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#171716">
+    <text x="40" y="54" font-size="13" letter-spacing="2.2">100x / SIGNAL FIELD</text>
+    <text x="560" y="54" text-anchor="end" font-size="13" letter-spacing="2.2">KEZD</text>
+    <text x="300" y="548" text-anchor="middle" font-size="15" letter-spacing="2.4">MAKE GLOBAL BUSINESS</text>
+    <text x="300" y="578" text-anchor="middle" font-size="15" letter-spacing="2.4">VISIBLE.</text>
+  </g>
+  <path d="M40 310H560" fill="none" stroke="#171716" stroke-width="1" stroke-dasharray="2 18" opacity="0.28"/>
+  <g fill="none" stroke="#171716" stroke-width="5" stroke-linecap="square">
+    <path d="M212 222v-20h24M388 222v-20h-24M212 398v20h24M388 398v20h-24"/>
+    <path d="M232 242 368 378"/>
+  </g>
+  <path d="M368 242 232 378" fill="none" stroke="#2B7FFF" stroke-width="6" stroke-linecap="square"/>
+  <circle cx="40" cy="310" r="4" fill="#2B7FFF" opacity="0.35"/>
+  <circle class="motion" cx="40" cy="310" r="5" fill="#2B7FFF">
+    <animate attributeName="cx" values="40;560;40" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</svg>

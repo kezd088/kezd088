@@ -1,49 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title desc">
-  <title id="title">100x mobile build system</title>
-  <desc id="desc">A narrow input, process, output, and feedback build system.</desc>
-  <style>
-    @media (prefers-reduced-motion: reduce) {
-      .pulse { display: none; }
-    }
-  </style>
-  <rect width="600" height="720" fill="#FFFFFF"/>
-  <path d="M36 66H564M36 654H564" fill="none" stroke="#171716" stroke-width="1" opacity="0.16"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="title desc">
+  <title id="title">100x mobile build loop</title>
+  <desc id="desc">Input, process, output, and feedback connected vertically by a moving signal.</desc>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  <rect width="600" height="760" fill="#FFFFFF"/>
   <g font-family="Arial, Helvetica, sans-serif" fill="#171716">
-    <text x="36" y="42" font-size="18">100x / BUILD SYSTEM</text>
-
-    <g transform="translate(92 104)">
-      <text y="0" font-size="16" fill="#666662">01</text>
-      <text y="36" font-size="30">INPUT</text>
-      <text y="70" font-size="20" fill="#666662">signals · materials · context</text>
-    </g>
-    <g transform="translate(92 244)">
-      <text y="0" font-size="16" fill="#666662">02</text>
-      <text y="36" font-size="30">PROCESS</text>
-      <text y="70" font-size="20" fill="#666662">agents · workflows · production</text>
-    </g>
-    <g transform="translate(92 384)">
-      <text y="0" font-size="16" fill="#666662">03</text>
-      <text y="36" font-size="30">OUTPUT</text>
-      <text y="70" font-size="20" fill="#666662">video · tools · systems</text>
-    </g>
-    <g transform="translate(92 524)">
-      <text y="0" font-size="16" fill="#666662">04</text>
-      <text y="36" font-size="30">FEEDBACK</text>
-      <text y="70" font-size="20" fill="#666662">evidence · data · iteration</text>
-    </g>
+    <text x="40" y="54" font-size="13" letter-spacing="2.2">100x / BUILD LOOP</text>
+    <text x="560" y="54" text-anchor="end" font-size="13" letter-spacing="2.2">BUILD → LEARN</text>
+    <text x="160" y="166" font-size="20">INPUT</text>
+    <text x="160" y="316" font-size="20">PROCESS</text>
+    <text x="160" y="466" font-size="20">OUTPUT</text>
+    <text x="160" y="616" font-size="20">FEEDBACK</text>
   </g>
-
-  <path d="M54 112V586" fill="none" stroke="#171716" stroke-width="1" opacity="0.34"/>
+  <path d="M110 150V600" fill="none" stroke="#171716" stroke-width="1.5" opacity="0.42"/>
   <g fill="#FFFFFF" stroke="#171716" stroke-width="2">
-    <circle cx="54" cy="122" r="6"/>
-    <circle cx="54" cy="262" r="6"/>
-    <circle cx="54" cy="402" r="6"/>
-    <circle cx="54" cy="542" r="6"/>
+    <circle cx="110" cy="150" r="7"/>
+    <circle cx="110" cy="300" r="7"/>
+    <circle cx="110" cy="450" r="7"/>
+    <circle cx="110" cy="600" r="7"/>
   </g>
-  <circle cx="54" cy="122" r="4" fill="#2B7FFF"/>
-  <circle class="pulse" cx="54" cy="122" r="5" fill="#2B7FFF">
-    <animate attributeName="cy" values="122;262;402;542;586;122" keyTimes="0;0.22;0.44;0.66;0.82;1" dur="8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;1;0.45;0" dur="8s" repeatCount="indefinite"/>
+  <circle cx="110" cy="150" r="4" fill="#2B7FFF"/>
+  <circle class="motion" cx="110" cy="150" r="5" fill="#2B7FFF">
+    <animate attributeName="cy" values="150;300;450;600;150" keyTimes="0;0.3;0.6;0.88;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0.6;0" dur="8s" repeatCount="indefinite"/>
   </circle>
-  <text x="564" y="690" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#666662">BUILD → VERIFY → SHIP → LEARN</text>
+  <text x="560" y="706" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2" fill="#171716">VERIFY → SHIP</text>
 </svg>
