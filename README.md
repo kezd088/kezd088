@@ -1,55 +1,53 @@
-# 100x / KEZD
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/100x-profile-hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/100x-profile-hero-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/100x-profile-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/100x-profile-hero.svg">
+  <img src="./assets/100x-profile-hero.svg" alt="100x — high-quality AI video for global business" width="100%">
+</picture>
 
-<p align="left">
-  <img src="./assets/100x-fold.svg" alt="100x signal motion" width="860" />
-</p>
+# Make global business visible.
 
-> **Make global business visible.**  
-> 让全球商业可见。
+**柯震东 / KEZD** — 100x Founder，AI 产品与系统构建者。
+
+我围绕一件具体的事持续构建：让高质量 AI 出海商业视频，成为个人可掌握、企业可规模化的全球商业生产力。
 
 I build AI products, agent workflows, and high-quality AI commercial video systems.
 
-我在构建 AI 产品、Agent 工作流与高质量 AI 商业视频系统。
+`AI PRODUCTS` · `AGENT WORKFLOWS` · `AI COMMERCIAL VIDEO`
 
-<details open>
-<summary><code>NOW / 现在</code></summary>
+## BUILD SYSTEM / 构建系统
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/100x-system-loop-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/100x-system-loop-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/100x-system-loop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/100x-system-loop.svg">
+  <img src="./assets/100x-system-loop.svg" alt="Input, process, output, and feedback build system" width="100%">
+</picture>
+
+## NOW / 现在
 
 | State | Focus |
 | --- | --- |
-| `BUILDING` | 100x |
-| `OPEN SOURCE` | Practical Skills and agent workflows / 可运行的 Skill 与 Agent 工作流 |
-| `FOCUS` | AI video · creator systems · global business / AI 视频 · 创作者系统 · 全球商业 |
+| `BUILDING` | `100x` — 高质量 AI 出海商业视频的生产与供给系统 |
+| `OPEN-SOURCING` | 可安装、可运行、可复现的 Skills 与 Agent 工作流 |
+| `OPERATING` | 把一次性 AI 输出变成可验收、可重复的生产系统 |
 
-</details>
+## PUBLIC WORK / 公开构建
 
-<details>
-<summary><code>BUILD LOG / 构建记录</code></summary>
+| Status | Work |
+| --- | --- |
+| `LIVE` | [`kezd088/kezd088`](https://github.com/kezd088/kezd088) — 这套 GitHub 主页系统与视觉源文件 |
+| `NEXT` | Practical Skills and agent workflows — 通过运行验证后逐项公开 |
 
-- `RUNNABLE` — 能安装、能运行、能复现
-- `EVIDENCE` — 记录验证过的，也记录失败过的
-- `SYSTEMS` — 把一次性输出变成可重复的工作流
-
-</details>
-
-## SELECTED WORK / 精选项目
-
-> Building in public starts here.  
-> 从这里开始公开构建。
+不把计划写成成果。新的公开项目会在可安装、可运行、可复现之后出现在这里。
 
 ## PRINCIPLES / 原则
 
-`RUNNABLE > IMPRESSIVE`  ·  `可运行 > 看起来厉害`  
-`EVIDENCE > CLAIMS`  ·  `证据 > 宣称`  
-`SYSTEMS > ONE-OFF OUTPUTS`  ·  `系统 > 一次性成果`
-
-<details>
-<summary><code>中文 / CHINESE</code></summary>
-
-我关注 AI 视频生产、Agent 系统与创作者工作流。
-
-这里会放可运行的工具、实验记录和经过验证的工作方法。
-
-</details>
+- `RUNNABLE > IMPRESSIVE` · `可运行 > 看起来厉害`
+- `EVIDENCE > CLAIMS` · `证据 > 宣称`
+- `SYSTEMS > ONE-OFF OUTPUTS` · `系统 > 一次性输出`
 
 ---
 

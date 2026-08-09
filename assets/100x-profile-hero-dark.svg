@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">100x profile banner dark</title>
+  <desc id="desc">The official 100x E1 reverse mark with the factual brand descriptor.</desc>
+  <rect width="1500" height="500" fill="#171716"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#FFFFFF">
+    <text x="80" y="166" font-size="22" letter-spacing="2.4">HIGH-QUALITY AI VIDEO</text>
+    <text x="80" y="202" font-size="22" letter-spacing="2.4">FOR GLOBAL BUSINESS</text>
+    <text x="80" y="335" font-size="15" letter-spacing="3.2" fill="#F4F4F2">LAUNCH / PACK / OS</text>
+  </g>
+  <rect x="80" y="252" width="320" height="4" fill="#2B7FFF"/>
+  <g transform="translate(728 70) scale(4)">
+    <g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M31 30 39 22v56"/>
+      <rect x="55" y="22" width="36" height="56" rx="18"/>
+      <rect x="99" y="22" width="36" height="56" rx="18"/>
+    </g>
+    <g fill="none" stroke="#2B7FFF" stroke-width="5.5" stroke-linecap="square">
+      <path d="m143 12 22 22M165 12l-22 22"/>
+    </g>
+  </g>
+</svg>
