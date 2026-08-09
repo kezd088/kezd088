@@ -13,48 +13,48 @@
     @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
   </style>
 
-  <path class="stroke" d="M750 60V520" fill="none" stroke-width="1" opacity="0.16"/>
+  <path class="stroke" d="M600 60V520" fill="none" stroke-width="1" opacity="0.16"/>
 
   <g font-family="Arial, Helvetica, sans-serif">
     <g>
-      <text class="ink" x="70" y="72" font-size="19">100x / SIGNAL FIELD</text>
-      <text class="ink" x="680" y="72" text-anchor="end" font-size="19">KEZD</text>
+      <text class="ink" x="60" y="72" font-size="19">100x / SIGNAL FIELD</text>
+      <text class="ink" x="540" y="72" text-anchor="end" font-size="19">KEZD</text>
 
-      <path class="stroke" d="M70 300H680" fill="none" stroke-width="1" stroke-dasharray="2 18" opacity="0.3"/>
+      <path class="stroke" d="M60 300H540" fill="none" stroke-width="1" stroke-dasharray="2 18" opacity="0.3"/>
       <g class="stroke" fill="none" stroke-width="5" stroke-linecap="square">
-        <path d="M285 206v-22h26M465 206v-22h-26M285 394v22h26M465 394v22h-26"/>
-        <path d="M307 226 443 374"/>
+        <path d="M210 206v-22h26M390 206v-22h-26M210 394v22h26M390 394v22h-26"/>
+        <path d="M232 226 368 374"/>
       </g>
-      <path d="M443 226 307 374" fill="none" stroke="#2B7FFF" stroke-width="6" stroke-linecap="square"/>
-      <circle cx="70" cy="300" r="4" fill="#2B7FFF" opacity="0.38"/>
-      <circle class="motion" cx="70" cy="300" r="5" fill="#2B7FFF">
-        <animate attributeName="cx" values="70;680;70" dur="7s" repeatCount="indefinite"/>
+      <path d="M368 226 232 374" fill="none" stroke="#2B7FFF" stroke-width="6" stroke-linecap="square"/>
+      <circle cx="60" cy="300" r="4" fill="#2B7FFF" opacity="0.38"/>
+      <circle class="motion" cx="60" cy="300" r="5" fill="#2B7FFF">
+        <animate attributeName="cx" values="60;540;60" dur="7s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.35;1;0.35" dur="7s" repeatCount="indefinite"/>
       </circle>
     </g>
 
     <g>
-      <text class="ink" x="820" y="72" font-size="19">100x / BUILD LOOP</text>
-      <text class="ink" x="1430" y="72" text-anchor="end" font-size="19">BUILD → LEARN</text>
+      <text class="ink" x="660" y="72" font-size="19">100x / BUILD LOOP</text>
+      <text class="ink" x="1440" y="72" text-anchor="end" font-size="19">BUILD → LEARN</text>
 
-      <path class="stroke" d="M840 300H1410" fill="none" stroke-width="1.5" opacity="0.42"/>
+      <path class="stroke" d="M680 300H1420" fill="none" stroke-width="1.5" opacity="0.42"/>
       <g class="surface stroke" stroke-width="2">
-        <circle cx="840" cy="300" r="7"/>
-        <circle cx="1030" cy="300" r="7"/>
-        <circle cx="1220" cy="300" r="7"/>
-        <circle cx="1410" cy="300" r="7"/>
+        <circle cx="680" cy="300" r="7"/>
+        <circle cx="927" cy="300" r="7"/>
+        <circle cx="1173" cy="300" r="7"/>
+        <circle cx="1420" cy="300" r="7"/>
       </g>
-      <circle cx="840" cy="300" r="4" fill="#2B7FFF"/>
-      <circle class="motion" cx="840" cy="300" r="5" fill="#2B7FFF">
-        <animate attributeName="cx" values="840;1030;1220;1410;840" keyTimes="0;0.3;0.6;0.88;1" dur="8s" repeatCount="indefinite"/>
+      <circle cx="680" cy="300" r="4" fill="#2B7FFF"/>
+      <circle class="motion" cx="680" cy="300" r="5" fill="#2B7FFF">
+        <animate attributeName="cx" values="680;927;1173;1420;680" keyTimes="0;0.3;0.6;0.88;1" dur="8s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0;1;1;0.6;0" dur="8s" repeatCount="indefinite"/>
       </circle>
 
       <g class="ink" font-size="21">
-        <text x="840" y="254" text-anchor="middle">INPUT</text>
-        <text x="1030" y="354" text-anchor="middle">PROCESS</text>
-        <text x="1220" y="254" text-anchor="middle">OUTPUT</text>
-        <text x="1410" y="354" text-anchor="middle">FEEDBACK</text>
+        <text x="680" y="254" text-anchor="middle">INPUT</text>
+        <text x="927" y="354" text-anchor="middle">PROCESS</text>
+        <text x="1173" y="254" text-anchor="middle">OUTPUT</text>
+        <text x="1420" y="354" text-anchor="middle">FEEDBACK</text>
       </g>
     </g>
   </g>
