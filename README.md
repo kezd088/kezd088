@@ -1,8 +1,12 @@
-# KEZD | SYSTEMS &gt; ONE-OFF OUTPUTS.
-
-> `100x` | **MAKE GLOBAL BUSINESS REACHABLE.**
-
+<samp>
+# KEZD<br>
+======<br>
+SYSTEMS &gt; ONE-OFF OUTPUTS.<br>
 <br>
+&gt; 100x<br>
+------<br>
+MAKE GLOBAL BUSINESS REACHABLE.
+</samp>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/100x-system-pair-mobile.svg">
